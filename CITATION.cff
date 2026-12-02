@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software, the accompanying study and the original datasets used in your analysis."
+title: "Analysis code for Matrix transcript responses to resistance training and their relation to individual strength in human skeletal muscle"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Dongling
+    family-names: Wang
+  - given-names: Shuang
+    family-names: Bai
+  - given-names: Pang
+    family-names: Lei
+  - given-names: Nan
+    family-names: Jiang
+  - given-names: Chenglin
+    family-names: Liu
+keywords:
+  - skeletal muscle
+  - resistance training
+  - muscle strength
+  - transcriptomics
+  - proteomics

@@ -1,0 +1,231 @@
+[
+  {
+    "scope": "protein",
+    "file": "data_log2_normalized.csv",
+    "urls": [
+      "https://raw.githubusercontent.com/fpm-cbmr/REX_sex_fibertype_proteomics/d946a70b97e63cc5131da14de0e6937323615240/data/data_log2_normalized.csv"
+    ],
+    "method": "sha256",
+    "digest": "8d8a960a92825d6d917972fa7669f2170fad152088968fd1448fa0b9b20227f6"
+  },
+  {
+    "scope": "protein",
+    "file": "Metadata_REX_pooled_fibers.csv",
+    "urls": [
+      "https://raw.githubusercontent.com/fpm-cbmr/REX_sex_fibertype_proteomics/d946a70b97e63cc5131da14de0e6937323615240/data-raw/Metadata_REX_pooled_fibers.csv"
+    ],
+    "method": "sha256",
+    "digest": "1f0c153a0076d10b48522996beabd0e35740e8c65618d1c3691480d178fb666b"
+  },
+  {
+    "scope": "protein",
+    "file": "leanmass_1rm_vo2max_data_v2.csv",
+    "urls": [
+      "https://raw.githubusercontent.com/fpm-cbmr/REX_sex_fibertype_proteomics/d946a70b97e63cc5131da14de0e6937323615240/data-raw/leanmass_1rm_vo2max_data_v2.csv"
+    ],
+    "method": "sha256",
+    "digest": "46988796dfcecc816398ec371002dc9065f0057ab5b0e7850df001fc94105bf5"
+  },
+  {
+    "scope": "protein",
+    "file": "pride_pg_matrix.tsv",
+    "urls": [
+      "https://ftp.pride.ebi.ac.uk/pride/data/archive/2026/09/PXD056664/REX_pooled_fibers.pg_matrix.tsv"
+    ],
+    "method": "sha256",
+    "digest": "d227be4aadf4c2808b170312bb62b2eebac4b8836d7eb0ae063a207aaf838ea8"
+  },
+  {
+    "scope": "protein",
+    "file": "library_based_data_raw.csv",
+    "urls": [
+      "https://raw.githubusercontent.com/fpm-cbmr/REX_sex_fibertype_proteomics/d946a70b97e63cc5131da14de0e6937323615240/data-raw/library_based_data_raw.csv"
+    ],
+    "method": "sha256",
+    "digest": "f9332963182edbaa05ee32d8a95285189ab8b758395481b27575ffd221841030"
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE137832.soft",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE137nnn/GSE137832/soft/GSE137832_family.soft.gz",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137832&targ=gsm&form=text&view=full"
+    ],
+    "method": "geo-samples-v1",
+    "digest": "eb2542496f1700f869defaf162a2e09374ac1d2fdf883a8fcce6115dab6b2025",
+    "note": "Hash of parsed sample identities and analysis fields. Downloaded file byte SHA-256 recorded separately."
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE167186.soft",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167186/soft/GSE167186_family.soft.gz",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167186&targ=gsm&form=text&view=full"
+    ],
+    "method": "geo-samples-v1",
+    "digest": "12526ef0d8e45d4c5b940659d531e02581249475a5517599ce20221ad5dcef0b",
+    "note": "Hash of parsed sample identities and analysis fields. Downloaded file byte SHA-256 recorded separately."
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE184951.soft",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE184nnn/GSE184951/soft/GSE184951_family.soft.gz",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE184951&targ=gsm&form=text&view=full"
+    ],
+    "method": "geo-samples-v1",
+    "digest": "a17a85960448343313a12e75989663a7a7a00966e21a0208c8214025e5692029",
+    "note": "Hash of parsed sample identities and analysis fields. Downloaded file byte SHA-256 recorded separately."
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE208639.soft",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE208nnn/GSE208639/soft/GSE208639_family.soft.gz",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208639&targ=gsm&form=text&view=full"
+    ],
+    "method": "geo-samples-v1",
+    "digest": "09d3952a16077c8b696ec4fb2d3ddb7a11461d2758a5a259b15c69978a0fe4fe",
+    "note": "Hash of parsed sample identities and analysis fields. Downloaded file byte SHA-256 recorded separately."
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE137832_physiology.xlsx",
+    "urls": [
+      "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0340309.s002"
+    ],
+    "method": "sha256",
+    "digest": "50eb6041d95942038867a39cc68ef0aeec5172e8974f797bc54c96ec138a1a72"
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE184951_knee.xlsx",
+    "urls": [
+      "https://dm5migu4zj3pb.cloudfront.net/manuscripts/156000/156125/JCI156125.sdt2.xlsx"
+    ],
+    "method": "sha256",
+    "digest": "e531a8b97712ffe14ee92ecfc8ba90f84d3f26cbd8c2eed2626068e53e4801a9"
+  },
+  {
+    "scope": "clinical",
+    "file": "GSE208639_strength.xlsx",
+    "urls": [
+      "https://df6sxcketz7bb.cloudfront.net/manuscripts/163000/163856/jci.insight.163856.sdval.xlsx",
+      "https://insight.jci.org/articles/view/163856/sd/2"
+    ],
+    "method": "sha256",
+    "digest": "386c7a8d68e28d6490badf52a99fa9f839f103f6ec89e101aef28992a6a3c2ac"
+  },
+  {
+    "scope": "resources",
+    "file": "h.all.v2025.1.Hs.symbols.gmt",
+    "urls": [
+      "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/h.all.v2025.1.Hs.symbols.gmt"
+    ],
+    "method": "sha256",
+    "digest": "f22066af72e215ccb7b89d88e492c07e1eef17534c2ca7b0f9902cfecbbdd8e9"
+  },
+  {
+    "scope": "resources",
+    "file": "c2.cp.reactome.v2025.1.Hs.symbols.gmt",
+    "urls": [
+      "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/c2.cp.reactome.v2025.1.Hs.symbols.gmt"
+    ],
+    "method": "sha256",
+    "digest": "53b9b506bf3be87700cbb3cbbbb7a6faa847fbe62e65421541b14a2b763bab6b"
+  },
+  {
+    "scope": "resources",
+    "file": "c5.go.bp.v2025.1.Hs.symbols.gmt",
+    "urls": [
+      "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/c5.go.bp.v2025.1.Hs.symbols.gmt"
+    ],
+    "method": "sha256",
+    "digest": "7fb5d2513caf56cc35b810f4ae39b6e075e5140e6cc14bf89de3bceae79b34e2"
+  },
+  {
+    "scope": "resources",
+    "file": "collectri.tsv",
+    "urls": [
+      "https://omnipathdb.org/interactions?datasets=collectri&genesymbols=yes&fields=sources,references&organisms=9606&license=academic"
+    ],
+    "method": "collectri-complete-table-v1",
+    "digest": "c28958ccae1bb4dd18d6b81b51719540358f1a5caa2b987c898772ebbb5f407e",
+    "original_file_sha256": "985df1c223bac5855efcd17551d003345a36b36c279d199085d1c144827cee88"
+  },
+  {
+    "scope": "resources",
+    "file": "liana.csv",
+    "urls": [
+      "https://raw.githubusercontent.com/saezlab/liana-py/0d87f67b49d7fb017a95265c4fae18aff19d4640/src/liana/resource/omni_resource.csv",
+      "https://raw.githubusercontent.com/saezlab/liana-py/main/src/liana/resource/omni_resource.csv"
+    ],
+    "method": "sha256",
+    "digest": "65e46a428818c0600de66c1574c94ff2f5dc80859998321c03a956d330dd67fb"
+  },
+  {
+    "scope": "rna",
+    "file": "GSE137832_raw_counts_GRCh38.p13_NCBI.tsv.gz",
+    "urls": [
+      "https://www.ncbi.nlm.nih.gov/geo/download/?type=rnaseq_counts&acc=GSE137832&format=file&file=GSE137832_raw_counts_GRCh38.p13_NCBI.tsv.gz"
+    ],
+    "method": "sha256",
+    "digest": "3596f18d33c27adaf67dba308b4957b303d31c79c3154e401e40bf1fa3b5096a"
+  },
+  {
+    "scope": "rna",
+    "file": "GCF_000001405.39_GRCh38.p13_genomic.gff.gz",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/109.20190905/GCF_000001405.39_GRCh38.p13/GCF_000001405.39_GRCh38.p13_genomic.gff.gz"
+    ],
+    "method": "sha256",
+    "digest": "51230afb1d43680b0858c68301516d329c409dc24ef37b476e5afdf7bc20ffe4",
+    "range_transfer_bytes": 48684136
+  },
+  {
+    "scope": "training",
+    "file": "GSE157585_raw_counts.txt.gz",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE157nnn/GSE157585/suppl/GSE157585_raw_counts.txt.gz"
+    ],
+    "method": "sha256",
+    "digest": "ddecbf4ac764eaa0b55c85eac2a43f5843abd7fa018c4f7dac8d7038bfb3d182"
+  },
+  {
+    "scope": "training",
+    "file": "GSE97084_GeneCount_raw.tsv.gz",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97084/suppl/GSE97084_GeneCount_raw.tsv.gz"
+    ],
+    "method": "sha256",
+    "digest": "23468cbab968014017441d5384a1d210d67f820b1fedacd6dcb92baae12921da"
+  },
+  {
+    "scope": "training",
+    "file": "GSE97084_GeneCount_raw_2.tsv.gz",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97084/suppl/GSE97084_GeneCount_raw_2.tsv.gz"
+    ],
+    "method": "sha256",
+    "digest": "65958411567d0c496101a50feca978ec0682e49f4493d3b062d0bb272e0a6963"
+  },
+  {
+    "scope": "training",
+    "file": "GSE117525_series_matrix.txt.gz",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE117nnn/GSE117525/matrix/GSE117525_series_matrix.txt.gz"
+    ],
+    "method": "sha256",
+    "digest": "54130cc4bbf305e900defa2d85f3ee18c56f92dc6d5355745e0a84353b313ed9"
+  },
+  {
+    "scope": "rna",
+    "file": "GSE167186_counts.csv.gz",
+    "urls": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167186/suppl/GSE167186_counts.csv.gz",
+      "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSE167186&format=file&file=GSE167186_counts.csv.gz"
+    ],
+    "method": "sha256",
+    "digest": "50e42a02981dc991845e3ee124eb653a64557811bc369b1e691799cf030f5a67"
+  }
+]

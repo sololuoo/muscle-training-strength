@@ -1,0 +1,20 @@
+# Generated data, compute environments and program output
+/.envs/
+/.venv/
+/public_data/
+/private_inputs/
+/analysis_work/
+/outputs/
+/output/
+/out/
+/rendered/
+/.cache/
+/logs/
+**/__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

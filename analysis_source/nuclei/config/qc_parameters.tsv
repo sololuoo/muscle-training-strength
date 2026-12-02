@@ -1,0 +1,27 @@
+key	value	purpose
+emptydrops_lower	100	Assumed ambient upper UMI boundary from raw rank pilot; full raw ambient retained
+emptydrops_niters	10000	Monte Carlo resolution; Limited retained
+fdr_primary	0.001	Primary nonempty droplet FDR
+fdr_relaxed	0.01	Predeclared cellcalling sensitivity
+min_umi_primary	500	Post-calling nucleus quality floor
+min_genes_primary	200	Post-calling gene detection floor
+max_mito_primary	5	Percent mitochondrial count ceiling
+min_umi_relaxed	300	Relaxed sensitivity candidate floor
+min_genes_relaxed	150	Relaxed sensitivity candidate floor
+max_mito_relaxed	10	Relaxed sensitivity mitochondrial ceiling
+min_umi_strict	1000	Strict sensitivity UMI floor
+min_genes_strict	500	Strict sensitivity gene floor
+max_mito_strict	2	Strict sensitivity mitochondrial ceiling
+cluster_resolution	0.4	RNA-only technical clustering for ambient and annotation
+annotation_marker_detection	0.1	Cluster marker detection fraction for support
+annotation_anchor_detection	0.1	Myosin anchor detection must accompany multi-marker support
+annotation_score_min	0.02	Cluster enrichment lower bound; multi-gene support separately required
+annotation_subtype_margin	0.1	Minimum mean log expression margin among subtype scores
+expected_doublet_rate	0.04	5000 expected recovery from loading; fixed before calling count review
+min_nuclei_pseudobulk_primary	30	Each leg independently; type-level paired eligibility
+min_umi_pseudobulk_primary	10000	Each leg independently raw pseudobulk counts
+min_pairs_primary_type	14	Type-level protocol candidacy not a claim of statistical power
+emptydrops_ignore_primary	499	Only predeclared >=500UMI primary candidates tested; full <=100UMI ambient pool unchanged
+rank_fitting_lower_primary	500	Exclude ambient rollover from nuclear-knee fit
+rank_fitting_lower_sensitivity	1000	Prespecified nuclear-knee stability comparison
+knee_stability_ratio_max	1.5	Provisional screening ratio; curve/manual review still required, not a gold standard

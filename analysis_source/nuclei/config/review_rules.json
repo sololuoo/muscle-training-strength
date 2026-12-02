@@ -1,0 +1,119 @@
+{
+  "version": "v3_manual_rules_v2_cluster_level_before_v3_cohort",
+  "qc_result_version": "primary_samples_v3",
+  "basis": "Predeclared after RNA-only v2 technical pilots, before any v3 cohort marker review or real training/strength contrasts. Conservative operational rules, not universally validated biological cutoffs.",
+  "membership": "Final primary_keep singlets only; v2 and representation-level opinions never transfer automatically.",
+  "marker_scale": "mean across nuclei of natural-log1p(CP10k), using saved SoupX-adjusted annotation sensitivity counts; raw counts remain pseudobulk primary layer",
+  "marker_detection_min": 0.1,
+  "marker_mean_min": 0.3,
+  "broad_myonuclear_panel": [
+    "TTN",
+    "NEB",
+    "ACTA1",
+    "DES",
+    "RYR1",
+    "DMD",
+    "MYOM1",
+    "RBM20"
+  ],
+  "broad_myonuclear_detected_min": 6,
+  "TTN_NEB_each_detection_min": 0.5,
+  "additional_structural_support_genes": [
+    "RYR1",
+    "DMD",
+    "MYOM1",
+    "RBM20"
+  ],
+  "additional_structural_support_min": 2,
+  "additional_structural_detection_min": 0.2,
+  "additional_structural_mean_min": 0.3,
+  "slow_panel": [
+    "MYH7",
+    "ATP2A2",
+    "TNNI1",
+    "TNNT1",
+    "MYL2",
+    "MYL3"
+  ],
+  "fast_panel": [
+    "MYH1",
+    "MYH2",
+    "ATP2A1",
+    "TNNI2",
+    "TNNT3",
+    "MYLPF"
+  ],
+  "slow_panel_detected_min_for_I": 4,
+  "fast_companion_panel": [
+    "ATP2A1",
+    "TNNI2",
+    "TNNT3",
+    "MYLPF"
+  ],
+  "fast_companion_support_min": 3,
+  "dominant_panel_mean_difference_primary": 0.5,
+  "dominant_panel_mean_difference_sensitivities": [
+    0.25,
+    0.75
+  ],
+  "near_zero_panel_difference_abs_below": 0.25,
+  "Type_I_anchor": "MYH7",
+  "Type_IIA_anchor": "MYH2",
+  "Type_IIX_anchor": "MYH1",
+  "Type_I_anchor_mean_must_not_be_below_either_fast_anchor": true,
+  "IIA_IIX_anchor_mean_difference_primary": 0.5,
+  "IIA_IIX_anchor_mean_difference_sensitivities": [
+    0.25,
+    0.75
+  ],
+  "competing_nonmyonuclear_lineage": "HOLD if a coherent competing panel has >=2 detected markers and its saved enrichment score is >=0.70 times myonuclear panel score; isolated ambient marker does not establish competing lineage",
+  "maximum_SoupX_rho": 0.3,
+  "minimum_positive_marker_retention": 0.5,
+  "raw_corrected_label_disagreement": "HOLD pending explicit adjudication; never silently select the favorable layer",
+  "ambient_model_DM_gate": "Separate final eligibility gate; held-out diagnostic must pass current fixed rule. Manual identity admit alone does not certify ambient control.",
+  "uncertain_labels_always_hold": [
+    "Unknown",
+    "Mixed",
+    "Myonuclei_unresolved"
+  ],
+  "representation_vs_final_singlet_label": "If stored PB label and final-singlet recomputed label differ, or either is an uncertain label, HOLD pending explicit versioned technical adjudication; do not relabel existing PB silently.",
+  "sample_type_admit": "Evaluate every original cluster by the same frozen criteria; unsupported original myonuclear subtype -> Myonuclei_unresolved, unsupported nonmyonuclear identity -> Unknown. Never rescue to a different subtype by outcome. Rebuild raw-count PB from all and only supported clusters, keep every retained nucleus in one class including Unknown; all counts conserved.",
+  "biological_pair_gate": "Root protocol requires both legs >=30 nuclei and >=10000 raw UMI per type, plus >=14 donors total; these do not set or modify marker thresholds.",
+  "nonmyonuclear_technical_identity": ">=3 detected panel genes including a specific anchor: FAP PDGFRA/DCN; Endothelial PECAM1/VWF; Pericyte RGS5/PDGFRB/NOTCH3; Smooth_muscle MYH11; Satellite PAX7 plus NCAM1 or CALCR; Immune PTPRC plus >=2 other immune markers; Schwann SOX10/PLP1/MPZ; Adipocyte ADIPOQ/PLIN1. Strong coherent competing panel holds mixed identity. These are technical labels only, never primary programme candidates.",
+  "source_identity": "The figure-inferred author exclusion stays separate and both legs excluded from main18; technical review still covers all38 libraries",
+  "family": "Only Type_I, Type_IIA, Type_IIX dominant transcript classes, maximum3; broad Myonuclei is separate technical PB only",
+  "required_review_fields": [
+    "sample_id",
+    "cell_type",
+    "review_decision",
+    "reviewer",
+    "evidence_path",
+    "reason",
+    "qc_version",
+    "marker_sha256",
+    "marker_files_and_sha256"
+  ],
+  "no_outcome_driven_adaptation": true,
+  "no_expected5000_hard_cap": true,
+  "no_threshold_selection_to_reach14_pairs": true,
+  "no_simple_codetection_equals_true_hybrid": true,
+  "dominant_class_does_not_imply_pure_fiber_or_cell_autonomous_effect": true,
+  "prepared_utc": "2026-11-01T02:26:13.738783+00:00",
+  "original_artifacts": "Original labels and original PB remain immutable technical sensitivity artifacts. Never choose original vs rebuilt by biological P.",
+  "estimand": "Terminal paired-leg difference within technically well-separated dominant nuclear transcript classes. Post-training membership may differ, so this is not fixed-fiber total effect or cell-autonomous causal effect.",
+  "after_rebuild_gates": "Recheck both-leg nuclei and UMI minimums, sample/type ambient and manual support, complete donor pairs and main18 author exclusion; never loosen to reach14 pairs.",
+  "required_cluster_fields": [
+    "sample_id",
+    "cluster",
+    "original_label",
+    "reviewed_label",
+    "cluster_decision",
+    "reason",
+    "qc_version",
+    "marker_sha256",
+    "rules_sha256"
+  ],
+  "whole_type_hold_rule": "HOLD entire sample/type only if rebuilt supported subset or other final gates fails; do not discard clearly supported clusters solely because another original cluster was ambiguous.",
+  "workflow_calibration_scope": "Cluster/QC selection not simulated in NB pseudobulk calibration; use symmetric RNA-only rules without trained labels, retain scope limitation.",
+  "whole_sample_type_HOLD_sensitivity": "Preserve v1 all-contributing-cluster HOLD strategy as technical boundary sensitivity; never select by donor count or biological P."
+}
